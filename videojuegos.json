@@ -1,4 +1,5 @@
-const games = [
+
+[
   {
     "id_game": 1,
     "title": "Mario Bros.",
@@ -27,7 +28,8 @@ const games = [
     "id_game": 3,
     "title": "Valorant",
     "genre": ["RPG"],
-    "platforms": "Pc","launch": 2020,
+    "platforms": "Pc",
+    "launch": 2020,
     "mp": true,
     "pricing_usd": 0.0,
     "age_aprop": "a",
@@ -57,4 +59,5 @@ const games = [
     "age_aprop": "k",
     "dev_team": "Supercell",
     "available": true
-  }]
+  }
+]
